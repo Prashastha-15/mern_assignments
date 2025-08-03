@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    background-color: #f9f9f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+p {
+    text-align: center;
+}
+
+.links {
+    text-decoration: underline;
+}
+
+.section {
+    text-align: left;
+    border-bottom: 2px solid #2c3e50;
+    margin-top: 20px;
+}
+
+.skills span {
+    border: 1px solid #000;
+    border-radius: 4px;
+    padding: 3px 6px;
+    background-color: #eaeaea;
+}
+
+ul {
+    list-style-type: square;
+    margin-left: 30px;
+}
+
+ul.circle {
+    list-style-type: circle;
+}
